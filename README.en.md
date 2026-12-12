@@ -1,7 +1,7 @@
 # Willpaper
 
 **Your screen, your way.**
-Clock, text, effects and taskbar in a single theme. For Windows 11 · Free · English and Português
+Wallpaper editor with clock, text, effects and taskbar, all in a single theme. For Windows 11 · Free · English and Português
 
 [**⬇ Download Willpaper**](../../releases/latest) · [Português](README.md)
 
