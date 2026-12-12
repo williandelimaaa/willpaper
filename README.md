@@ -1,7 +1,7 @@
 # Willpaper
 
 **Sua tela, do seu jeito.**
-Relógio, textos, efeitos e barra de tarefas, tudo em um tema. Para Windows 11 · Gratuito · Português e English
+Editor de wallpaper com relógio, textos, efeitos e barra de tarefas, tudo em um tema. Para Windows 11 · Gratuito · Português e English
 
 [**⬇ Baixar o Willpaper**](../../releases/latest) · [English](README.en.md)
 
