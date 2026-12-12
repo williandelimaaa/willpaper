@@ -1,74 +1,70 @@
 # Willpaper
 
-**Wallpapers animados e editáveis para o Windows 11 — leves, bonitos e fáceis de usar.**
-*Animated, editable wallpapers for Windows 11 — light, good-looking and easy to use.*
+**Sua tela, do seu jeito.**
+Relógio, textos, efeitos e barra de tarefas, tudo em um tema. Para Windows 11 · Gratuito · Português e English
 
-[**⬇ Baixar a versão mais recente / Download the latest version**](../../releases/latest)
+[**⬇ Baixar o Willpaper**](../../releases/latest) · [English](README.en.md)
 
-<!-- Coloque aqui 2 ou 3 prints/GIFs do Willpaper (use imagens suas). Exemplo:
-![Galeria do Willpaper](prints/galeria.png)
+<!-- Quando tiver o print, tire os sinais de comentário da linha abaixo (e de todas as outras iguais):
+![Willpaper](prints/capa.png)
 -->
 
 ---
 
-## Português
+## O que você faz com ele
 
-O Willpaper transforma o seu papel de parede em algo vivo. Você adiciona suas imagens, e o Willpaper deixa você colocar
-relógio, textos, camadas, máscaras e efeitos por cima — tudo com editores simples, sem precisar entender de programação.
+### Crie um tema completo
+Adicione uma imagem e coloque por cima relógio, textos, outras imagens e efeitos. O resultado aparece na hora, e tudo fica salvo junto com a imagem.
 
-### O que ele faz
-- **Galeria** com suas imagens e GIFs, slideshow automático e troca de wallpaper com fade.
-- **Editores** de Relógio (hora e data), Texto, Imagem, Máscara e Barra de Tarefas, com efeitos e animações.
-- **Máscara com Varinha Mágica**: coloque o relógio ou o texto *atrás* de partes da foto.
-- **Ambiente**: dezenas de efeitos (chuva, neve, vagalumes, névoa, pássaros...) que reagem ao mouse, ao PC e ao som.
-- **Paralaxe**: o fundo e as camadas se movem com profundidade.
-- **Barra de tarefas** do Windows 11 em Original, Transparente ou Desfoque, com formato e cantos ajustáveis.
-- **Vários monitores**: Multitela (um wallpaper por tela) e Panorama (uma imagem em todas as telas).
-- **Game Mode e Modo Economia**: o Willpaper pausa sozinho quando você joga, para não tirar desempenho.
-- **Temas**: exporte e importe wallpapers completos (arquivo `.wptheme`).
-- Tema claro e escuro, em **Português e English**.
+<!-- ![Editor](prints/editor.png) -->
 
-### Como instalar
-1. Clique em **Baixar a versão mais recente** (acima) e, na página que abrir, baixe o arquivo **`Willpaper_..._x64-setup.exe`**.
+### Relógio atrás da montanha
+Com a Máscara, o relógio passa por trás de montanhas, árvores e outros objetos da imagem.
+
+<!-- ![Máscara](prints/mascara.png) -->
+
+### Wallpaper com vida
+Chuva, neve, névoa, vagalumes, ondas e paralaxe, que dá profundidade à imagem. Os efeitos podem reagir ao mouse.
+
+<!-- ![Ambiente](prints/ambiente.gif) -->
+
+### Barra de tarefas do seu jeito
+Normal, transparente, borrada, colorida ou de vidro, diferente em cada wallpaper.
+
+<!-- ![Barra de tarefas](prints/barra.png) -->
+
+### Temas para guardar e compartilhar
+Exporte um tema num arquivo `.wptheme` e passe para outra pessoa. O Willpaper já vem com **20 temas de exemplo** para você começar.
+
+<!-- ![Galeria](prints/galeria.png) -->
+
+### Vários monitores
+**Multitela:** uma imagem em cada monitor. **Panorama:** uma imagem espalhada por todos.
+
+### Não atrapalha seus jogos
+O Game Mode e o Modo Economia pausam o wallpaper sozinhos quando você joga.
+
+**E ainda:** slideshow com troca suave, GIFs animados, tema claro e escuro.
+
+---
+
+## Como instalar
+1. Clique em **Baixar o Willpaper** e, na página que abrir, baixe o arquivo **`Willpaper_..._x64-setup.exe`**.
 2. Abra o arquivo e siga o instalador.
-3. **Aviso do Windows ("O Windows protegeu o computador")**: é normal no primeiro uso, porque o instalador ainda não tem
-   assinatura digital paga. Clique em **Mais informações** e depois em **Executar assim mesmo**.
-4. Para desinstalar: Configurações do Windows → Aplicativos.
+3. Se o Windows mostrar **"O Windows protegeu o computador"**, clique em **Mais informações** e depois em **Executar assim mesmo**.
+   Isso acontece porque o instalador ainda não tem assinatura digital paga.
 
-### Perguntas rápidas
-- **O Willpaper envia meus dados para a internet?** Não. Ele funciona no seu computador, não coleta nem envia dados pessoais.
-- **Ele apaga minhas imagens?** Nunca. Ele guarda uma cópia própria e não toca nos arquivos originais.
+Para desinstalar: Configurações do Windows → Aplicativos.
+
+## Perguntas rápidas
+- **O Willpaper envia meus dados para a internet?** Não. Ele funciona no seu computador e não coleta nem envia dados pessoais.
+- **Ele apaga minhas imagens?** Nunca. Ele guarda uma cópia própria e não toca nos originais.
 - **O antivírus reclamou.** Para desenhar a barra de tarefas, o Willpaper carrega um componente dentro do Explorador de Arquivos
-  do Windows, e alguns antivírus estranham isso. Se acontecer, desative o recurso da barra de tarefas ou adicione o Willpaper
-  às exceções do antivírus.
+  do Windows, e alguns antivírus estranham isso. Desative o recurso da barra de tarefas ou adicione o Willpaper às exceções.
 - **É grátis?** Sim, o uso é gratuito. Veja a [licença](LICENSE).
 
-### Requisitos
-Windows 11 (64 bits).
+**Requisitos:** Windows 11 (64 bits).
 
 ---
 
-## English
-
-Willpaper turns your wallpaper into something alive. Add your images, then place a clock, text, layers, masks and effects on
-top of them — all with simple editors, no programming needed.
-
-**Features:** gallery with images and animated GIFs and automatic slideshow · editors for Clock, Text, Image, Mask and
-Taskbar with effects and animations · Magic Wand masks (put the clock *behind* parts of the photo) · Ambient effects (rain,
-snow, fireflies, fog, birds…) that react to the mouse, the PC and sound · Parallax · Windows 11 taskbar styles (Original,
-Clear, Blur) · multi-monitor (Multi-screen and Panorama) · Game Mode and Economy Mode · exportable themes (`.wptheme`) · light
-and dark themes · English and Portuguese.
-
-**Install:** click **Download the latest version**, download `Willpaper_..._x64-setup.exe`, and run it. If Windows shows
-"Windows protected your PC", click **More info → Run anyway** (the installer isn't signed with a paid certificate yet).
-
-**Privacy:** Willpaper runs on your computer and does not collect or send personal data. It never deletes your original files.
-
-**Antivirus note:** to draw the taskbar, Willpaper loads a component inside Windows File Explorer; some antivirus programs may
-flag this. You can turn the taskbar feature off or add Willpaper to your antivirus exceptions.
-
-**Requirements:** Windows 11 (64-bit).
-
----
-
-© 2026 Willian de Lima. Free to use; all rights reserved — see [LICENSE](LICENSE). Third-party components: [CREDITS.md](CREDITS.md).
+© 2026 Willian de Lima. Veja a [licença](LICENSE) e os [créditos de terceiros](CREDITS.md).
