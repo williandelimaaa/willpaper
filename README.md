@@ -5,9 +5,7 @@ Editor de wallpaper com relógio, textos, efeitos e barra de tarefas, tudo em um
 
 [**⬇ Baixar o Willpaper**](../../releases/latest) · [English](README.en.md)
 
-<!-- Quando tiver o print, tire os sinais de comentário da linha abaixo (e de todas as outras iguais):
 ![Willpaper](prints/capa.png)
--->
 
 ---
 
@@ -16,27 +14,27 @@ Editor de wallpaper com relógio, textos, efeitos e barra de tarefas, tudo em um
 ### Crie um tema completo
 Adicione uma imagem e coloque por cima relógio, textos, outras imagens e efeitos. O resultado aparece na hora, e tudo fica salvo junto com a imagem.
 
-<!-- ![Editor](prints/editor.png) -->
+![Editor](prints/editor.png)
 
 ### Relógio atrás da montanha
 Com a Máscara, o relógio passa por trás de montanhas, árvores e outros objetos da imagem.
 
-<!-- ![Máscara](prints/mascara.png) -->
+![Máscara](prints/mascara.png)
 
 ### Wallpaper com vida
 Chuva, neve, névoa, vagalumes, ondas e paralaxe, que dá profundidade à imagem. Os efeitos podem reagir ao mouse.
 
-<!-- ![Ambiente](prints/ambiente.gif) -->
+![Ambiente](prints/ambiente.png)
 
 ### Barra de tarefas do seu jeito
 Normal, transparente, borrada, colorida ou de vidro, diferente em cada wallpaper.
 
-<!-- ![Barra de tarefas](prints/barra.png) -->
+![Barra de tarefas](prints/barra.png)
 
 ### Temas para guardar e compartilhar
 Exporte um tema num arquivo `.wptheme` e passe para outra pessoa. O Willpaper já vem com **20 temas de exemplo** para você começar.
 
-<!-- ![Galeria](prints/galeria.png) -->
+![Galeria](prints/galeria.png)
 
 ### Vários monitores
 **Multitela:** uma imagem em cada monitor. **Panorama:** uma imagem espalhada por todos.

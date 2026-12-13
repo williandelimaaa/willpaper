@@ -5,9 +5,7 @@ Wallpaper editor with clock, text, effects and taskbar, all in a single theme. F
 
 [**⬇ Download Willpaper**](../../releases/latest) · [Português](README.md)
 
-<!-- When you have the screenshot, remove the comment marks around the line below (and around all the similar ones):
 ![Willpaper](prints/capa.png)
--->
 
 ---
 
@@ -16,27 +14,27 @@ Wallpaper editor with clock, text, effects and taskbar, all in a single theme. F
 ### Build a complete theme
 Add an image and place a clock, text, other images and effects on top. The result shows right away, and everything is saved with the image.
 
-<!-- ![Editor](prints/editor.png) -->
+![Editor](prints/editor.png)
 
 ### Clock behind the mountain
 With Mask, the clock passes behind mountains, trees and other objects in the image.
 
-<!-- ![Mask](prints/mascara.png) -->
+![Mask](prints/mascara.png)
 
 ### A wallpaper that feels alive
 Rain, snow, fog, fireflies, ripples and parallax, which adds depth to the image. Effects can react to the mouse.
 
-<!-- ![Ambient](prints/ambiente.gif) -->
+![Ambient](prints/ambiente.png)
 
 ### Taskbar your way
 Original, clear, blurred, colored or glass, different on each wallpaper.
 
-<!-- ![Taskbar](prints/barra.png) -->
+![Taskbar](prints/barra.png)
 
 ### Themes to keep and share
 Export a theme as a `.wptheme` file and send it to someone. Willpaper comes with **20 sample themes** to get you started.
 
-<!-- ![Gallery](prints/galeria.png) -->
+![Gallery](prints/galeria.png)
 
 ### Multiple monitors
 **Multi-screen:** a different image on each monitor. **Panorama:** one image across all of them.
